@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 This is file B of car Branch hai re
+======
+This is file B of bike Branch hai jiiiiiiiiiiiiii
+>>>>>>> bike
